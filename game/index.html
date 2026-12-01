@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUMEN TIDE — a lantern-skiff arcade game</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #04141c;
+  }
+  #game {
+    display: block; width: 100vw; height: 100vh;
+    cursor: crosshair;
+    touch-action: none;
+  }
+  #fallback {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    color: #bfe8ef; font: 16px/1.5 system-ui, sans-serif; text-align: center;
+    display: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480"></canvas>
+<div id="fallback">LUMEN TIDE needs JavaScript and canvas to play.</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
